@@ -10,8 +10,8 @@ While practicing EEG preprocessing and ERP on a single subjects data, I noticed 
  
 ## Hypotheses
  
-- **H1 (vMMN):** vMMN = ERP(rep 1) − ERP(rep 5) is *less negative* for angry than for happy faces, i.e. vMMN(angry) − vMMN(happy) > 0.
-- **H2 (P1):** P1 is *larger* for angry than for happy faces.
+- **H1 (vMMN):** vMMN = ERP(rep 1) − ERP(rep 5) is *less negative* for angry than for happy faces, i.e. vMMN(angry) − vMMN(happy) > 0
+- **H2 (P1):** P1 is *larger* for angry than for happy faces
  
 ## Method
  
