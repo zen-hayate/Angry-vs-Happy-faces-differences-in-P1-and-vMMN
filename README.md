@@ -17,9 +17,9 @@ While practicing EEG preprocessing and ERP on a single subjects data, I noticed 
 
 Figures:
 
-![Grand-average ERPs in the occipito-parietal ROI](figures/erp_roi_grand_average.png)
+![Grand-average ERPs in the occipito-parietal ROI](erp_roi_grand_average.png)
 
-![vMMN difference waves](figures/vmmn_difference_waves.png)
+![vMMN difference waves](vmmn_difference_waves.png)
 
 | Test | Mean (µV) | *t*(90) | *p* | dz | BF₁₀ | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
