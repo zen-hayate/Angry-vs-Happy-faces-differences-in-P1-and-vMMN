@@ -18,7 +18,7 @@ While practicing EEG preprocessing and ERP on a single subjects data, I noticed 
 - **Dataset:** *Loneliness EEG – Roving Oddball Task*, OpenNeuro [ds007827](https://openneuro.org/datasets/ds007827). I used the authors' **preprocessed**(`derivatives/sub-*/eeg/*_task-RovingOddball_eeg-epo.fif.gz`).
 - **Task:** roving oddball with angry and happy faces; 1,500 trials per participant in 4 blocks of 375 (per the dataset documentation). Epochs are labelled `emotion/repetition`: `angry/1`, `angry/5`, `happy/1`, `happy/5`.
 - **Participants:** the 7 participants flagged for exclusion in `participants.tsv` were removed, plus `sub-01`, the participant I used while practising, so that the hypothesis test is not circular. So **N = 91** remained. The dataset's loneliness variable is not used and all included participants are pooled.
-- **Context:** the dataset accompanies a study of loneliness and face processing by Bathelt, Dijk & Otten (see Credits below).
+- **Context:** the dataset accompanies a study of loneliness and face processing by Bathelt, Dijk & Otten.
  
 **Pipeline**
  
@@ -42,9 +42,9 @@ While practicing EEG preprocessing and ERP on a single subjects data, I noticed 
  
 Figures:
  
-![Grand-average ERPs in the occipito-parietal ROI](figures/erp_roi_grand_average.png)
+![Grand-average ERPs in the occipito-parietal ROI](Figures/erp_roi_grand_average.png)
  
-![vMMN difference waves](figures/vmmn_difference_waves.png)
+![vMMN difference waves](Figures/vmmn_difference_waves.png)
  
 | Test | Mean (µV) | *t*(90) | *p* | dz | BF₁₀ | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ A full write-up is in **REPORT.md**.
  
 ## Reproduce
  
-Download the dataset thr default folder is named `ds007827`
+Download the dataset the default folder is named `ds007827`
  
 ```python
 import openneuro
