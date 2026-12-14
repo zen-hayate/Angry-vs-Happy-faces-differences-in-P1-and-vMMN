@@ -64,8 +64,7 @@ The Angry faces evoke a larger P1 than happy faces, and the effect looks the sam
 There is no support found for a smaller vMMN to angry faces.
  
 My single-participant impression was right for P1 and wrong for vMMN, which was the reason to test at group level.
- 
-A full write-up is in **REPORT.md**.
+
  
 ---
  
@@ -78,7 +77,7 @@ import openneuro
 openneuro.download(dataset='ds007827', target_dir='ds007827', include=['participants.tsv', 'derivatives'])
 ```
  
-Then open and run `Differences_between_angry_vs_happy_faces_for_P1___vMMN_in_roving_oddball_-_Analysis.ipynb`.
+Then open and run `Analysis Code.ipynb`.
  
 ## Data source
  
